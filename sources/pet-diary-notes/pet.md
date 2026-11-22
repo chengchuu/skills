@@ -9,6 +9,7 @@
 - [25-0603-Paw-Up-Playtime](#25-0603-paw-up-playtime)
 - [25-0610-Little-Paws-Lazy-Lounging](#25-0610-little-paws-lazy-lounging)
 - [25-0703-A-Quiet-Grooming-Break](#25-0703-a-quiet-grooming-break)
+- [25-0714-Couch-Time-Playtime](#25-0714-couch-time-playtime)
 - [25-0718-Mamamoomama](#25-0718-mamamoomama)
 - [25-0724-Bite-Kick-Repeat](#25-0724-bite-kick-repeat)
 - [26-0811-Curious-Eyes-Everywhere](#26-0811-curious-eyes-everywhere)
@@ -195,6 +196,26 @@ jp:
 ソファで毛づくろい
 ソファに寝そべって顔を下げ、静かにふわふわの毛をなめてお手入れ中。
 #猫 #猫のいる暮らし #毛づくろい #ペット日記
+
+## 25-0714-Couch-Time-Playtime
+
+zh:
+沙发上的玩耍时间
+小猫在沙发上玩耍，仰着毛茸茸的小脑袋往上看。
+BGM: Somewhere Only We Know
+#猫咪日常 #小猫 #猫咪玩耍 #宠物日记
+
+en:
+Couch Time, Playtime
+The kitten plays on the couch, tilting her fluffy little head up to look.
+BGM: Somewhere Only We Know
+#Kitten #PlayfulCat #CatLife #PetDiary
+
+jp:
+ソファで遊ぶひととき
+ソファで遊ぶ子猫が、ふわふわの小さな頭を上に向けて見上げている。
+BGM: Somewhere Only We Know
+#子猫 #猫のいる暮らし #猫と遊ぶ #猫の日
 
 ## 25-0718-Mamamoomama
 

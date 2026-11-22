@@ -44,6 +44,12 @@ const personalExampleMetadata = new Map([
     format: "Vlog",
     note: "User-provided sofa lounging case; pet identity 嘟嘟, date, Vlog format, real-life status, and platform supplied in request context; Japanese sentence fragment preserved as supplied",
   }],
+  ["25-0714-Couch-Time-Playtime", {
+    mood: "Lively",
+    tone: "Playful",
+    format: "Vlog",
+    note: "User-provided multilingual couch playtime case with the kitten looking up",
+  }],
   ["25-0718-Mamamoomama", {
     mood: "Lively",
     tone: "Playful",
@@ -135,6 +141,7 @@ const groups = {
   ],
   "playful-and-funny.md": [
     ["25-0603-Paw-Up-Playtime", "Raised-paw playtime", "Unknown", "Raising a paw while playing with the owner"],
+    ["25-0714-Couch-Time-Playtime", "Couch playtime", "Unknown", "Playing on the couch and tilting the head up to look"],
     ["25-0718-Mamamoomama", "Reaching for a small object", "Unknown", "Extending a paw to grab a small object"],
     ["26-0811-Curious-Eyes-Everywhere", "Looking around curiously", "Unknown", "Looking around in different directions"],
     ["25-0724-Bite-Kick-Repeat", "Nibbling and bunny kicks", "Unknown", "Playing, nibbling, and kicking with the hind legs"],
