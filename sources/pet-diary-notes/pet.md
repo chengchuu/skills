@@ -6,6 +6,7 @@
 - [25-0601-A-Little-Sofa-Nap](#25-0601-a-little-sofa-nap)
 - [25-0601-A-Little-Belly-A-Lazy-Nap](#25-0601-a-little-belly-a-lazy-nap)
 - [25-0602-A-Sleepy-Peek](#25-0602-a-sleepy-peek)
+- [25-0602-Those-Round-Little-Eyes](#25-0602-those-round-little-eyes)
 - [25-0603-Paw-Up-Playtime](#25-0603-paw-up-playtime)
 - [25-0610-Little-Paws-Lazy-Lounging](#25-0610-little-paws-lazy-lounging)
 - [25-0703-A-Quiet-Grooming-Break](#25-0703-a-quiet-grooming-break)
@@ -137,6 +138,26 @@ jp:
 ソファでお昼寝中の子猫が、うっすら目を開けて耳をぴくっと動かした。
 BGM: death bed
 #子猫 #猫のいる暮らし #お昼寝猫 #ペット日記
+
+## 25-0602-Those-Round-Little-Eyes
+
+zh:
+圆溜溜的小眼神
+毛茸茸的小猫坐在地板上望着我。
+BGM: Somewhere Only We Know
+#小猫 #猫咪日常 #猫咪 #宠物日记
+
+en:
+Those Round Little Eyes
+The fluffy kitten sits on the floor, looking at me with wide, round eyes.
+BGM: Somewhere Only We Know
+#Kitten #CatLife #PetDiary
+
+jp:
+まんまるおめめ
+ふわふわの子猫が床にちょこんと座って、まんまるな目で私を見つめている。
+BGM: Somewhere Only We Know
+#子猫 #猫のいる暮らし #まんまるおめめ #ペット日記
 
 ## 25-0603-Paw-Up-Playtime
 

@@ -32,6 +32,12 @@ const personalExampleMetadata = new Map([
     format: "Vlog",
     note: "User-approved multilingual sofa nap case with a sleepy peek and ear twitch; the Chinese description mentions only the eyes opening",
   }],
+  ["25-0602-Those-Round-Little-Eyes", {
+    mood: "Cute",
+    tone: "Gentle",
+    format: "Vlog",
+    note: "User-provided multilingual Vlog case of the kitten sitting on the floor and looking at the owner",
+  }],
   ["25-0603-Paw-Up-Playtime", {
     mood: "Lively",
     tone: "Playful",
@@ -121,6 +127,7 @@ const groups = {
     ["25-0602 Tired All the Time", "Sofa nap", "Unknown", "Sleeping on a sofa"],
   ],
   "companionship-and-affection.md": [
+    ["25-0602-Those-Round-Little-Eyes", "Round-eyed gaze", "Unknown", "Sitting on the floor and looking at the owner"],
     ["25-0601-A-Quiet-Curious-Gaze", "Curious gaze", "Unknown", "Showing a curious, round-eyed expression"],
     ["26-0808-A-Curious-Look", "Curious gaze", "Unknown", "Looking curiously at the owner"],
     ["26-0207-Completely-Unguarded", "Tucked paws and gaze", "Unknown", "Sitting with paws tucked and looking"],

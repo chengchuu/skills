@@ -6,14 +6,14 @@ This manifest maps every pet diary source section in `sources/pet-diary-notes/pe
 
 - Canonical source: `sources/pet-diary-notes/pet.md`
 - Historical source path: `temp/pet-examples/pet.md`
-- Source bytes: 45144
-- Source SHA-256: `7da86c3939572a8ee7ea65a9e0d0084f032a7aa17a04906fe92355eb10450b42`
-- Source sections: 74
+- Source bytes: 45785
+- Source SHA-256: `3a68c1fad4589e4439b9bd1197c4767625177f285e63f9e2334759223c133698`
+- Source sections: 75
 - Recovered former supplemental sections: 6; source headings are canonical.
-- Curated examples: 74
+- Curated examples: 75
 - Merge decisions: no source sections are merged; every distinct source section is retained once.
-- Language availability: zh-CN 74, en 73, ja-JP 56.
-- Content types: real-life 64, AI-generated 10.
+- Language availability: zh-CN 75, en 74, ja-JP 57.
+- Content types: real-life 65, AI-generated 10.
 - Geography policy: real-life entries omit geography; AI location is retained for generated examples only.
 
 ## Section mapping
@@ -23,6 +23,7 @@ This manifest maps every pet diary source section in `sources/pet-diary-notes/pe
 | `25-0601-A-Little-Sofa-Nap` | 2025-06-01 | none | Sleep and relaxation | [sleep-and-relaxation.md](examples/sleep-and-relaxation.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-approved multilingual sofa nap case; pet identity 嘟嘟, date, Vlog format, real-life status, platform, and BGM supplied in request context |
 | `25-0601-A-Little-Belly-A-Lazy-Nap` | 2025-06-01 | none | Sleep and relaxation | [sleep-and-relaxation.md](examples/sleep-and-relaxation.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-approved multilingual afternoon nap case; pet identity 嘟嘟, date, Vlog format, real-life status, platform, and BGM supplied in request context |
 | `25-0602-A-Sleepy-Peek` | 2025-06-02 | none | Sleep and relaxation | [sleep-and-relaxation.md](examples/sleep-and-relaxation.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-approved multilingual sofa nap case with a sleepy peek and ear twitch; the Chinese description mentions only the eyes opening |
+| `25-0602-Those-Round-Little-Eyes` | 2025-06-02 | none | Companionship and affection | [companionship-and-affection.md](examples/companionship-and-affection.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-provided multilingual Vlog case of the kitten sitting on the floor and looking at the owner |
 | `25-0603-Paw-Up-Playtime` | 2025-06-03 | none | Playful and funny | [playful-and-funny.md](examples/playful-and-funny.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-provided raised-paw playtime case; pet identity 嘟嘟, date, Vlog format, real-life status, and platform supplied in request context |
 | `25-0610-Little-Paws-Lazy-Lounging` | 2025-06-10 | none | Sleep and relaxation | [sleep-and-relaxation.md](examples/sleep-and-relaxation.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-provided sofa lounging case; pet identity 嘟嘟, date, Vlog format, real-life status, and platform supplied in request context; Japanese sentence fragment preserved as supplied |
 | `25-0703-A-Quiet-Grooming-Break` | 2025-07-03 | none | Grooming and care | [grooming-and-care.md](examples/grooming-and-care.md) | zh-CN, en, ja-JP | not applicable | Real-life | Unique | Keep distinct | none | High | User-provided sofa grooming case; pet identity 嘟嘟, date, Vlog format, real-life status, and platform supplied in request context; Japanese BGM omitted as supplied |
