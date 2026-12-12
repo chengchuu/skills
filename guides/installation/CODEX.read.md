@@ -1,9 +1,12 @@
 # Install Cheng Skills for Codex CLI <!-- omit from toc -->
 
-If you already use the [Cheng Skills plugin](../../README.md#install-or-update-the-codex-plugin), skip the standalone installation to avoid duplicate entries.
+Install skills individually or use the [Cheng Skills plugin](#install-or-update-the-codex-plugin) to manage all seven together. Avoid installing the same skill both ways.
 
 ## Table of contents <!-- omit from toc -->
 
+- [Install or update the Codex plugin](#install-or-update-the-codex-plugin)
+  - [Install the plugin](#install-the-plugin)
+  - [Update the plugin](#update-the-plugin)
 - [Install an individual skill](#install-an-individual-skill)
   - [`prefer-mazey`](#prefer-mazey)
   - [`prefer-layer`](#prefer-layer)
@@ -18,6 +21,58 @@ If you already use the [Cheng Skills plugin](../../README.md#install-or-update-t
 - [Update a skill](#update-a-skill)
 - [Uninstall a skill](#uninstall-a-skill)
 - [Official documentation](#official-documentation)
+
+## Install or update the Codex plugin
+
+The plugin installs all seven skills together. Use a Codex CLI with `codex plugin add` support, Node.js, and rsync.
+
+### Install the plugin
+
+Create `~/.agents/plugins/marketplace.json` and its parent directories if needed. If you already have a [personal marketplace](https://developers.openai.com/plugins/build/plugins), add only the `cheng-skills` entry to its `plugins` array. Keep existing entries and use your marketplace name in place of `personal` below.
+
+```json
+{
+  "name": "personal",
+  "plugins": [
+    {
+      "name": "cheng-skills",
+      "source": { "source": "local", "path": "./plugins/cheng-skills" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}
+```
+
+Run the following [update command](#update-the-plugin) for the first installation and each refresh.
+
+### Update the plugin
+
+From the root of this repository, run the block below. It replaces the plugin files under `~/plugins/cheng-skills/`, including local edits in the synced directories. It adds a unique version suffix only to the marketplace copy.
+
+```bash
+(
+  set -e
+  plugin="$HOME/plugins/cheng-skills"
+  node -e 'if (require("./.codex-plugin/plugin.json").name !== "cheng-skills") process.exit(1)'
+  mkdir -p "$plugin"
+  if [ . -ef "$plugin" ]; then
+    echo "Run this from a separate source checkout." >&2
+    exit 1
+  fi
+  rsync -a --delete .codex-plugin assets skills LICENSE "$plugin/"
+  node -e '
+    const fs = require("node:fs");
+    const file = process.argv[1];
+    const manifest = require("./.codex-plugin/plugin.json");
+    manifest.version += "+codex." + Date.now();
+    fs.writeFileSync(file, JSON.stringify(manifest, null, 2) + "\n");
+  ' "$plugin/.codex-plugin/plugin.json"
+  codex plugin add cheng-skills@personal
+)
+```
+
+Start a new Codex task after installation or an update so Codex loads the current plugin and skills.
 
 ## Install an individual skill
 
