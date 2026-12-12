@@ -2,14 +2,11 @@
 
 Reusable developer workflow skills packaged as a skill-only Codex plugin. The `.codex-plugin/plugin.json` manifest points at independent skills under `skills/` and does not configure apps, connectors, MCP servers, or hooks.
 
+<!-- omit from toc -->
 ## Table of contents
 
-- [Table of contents](#table-of-contents)
 - [Available skills](#available-skills)
 - [Install an individual skill](#install-an-individual-skill)
-  - [Codex skill installer](#codex-skill-installer)
-  - [GitHub Copilot app](#github-copilot-app)
-  - [WorkBuddy AI](#workbuddy-ai)
   - [Manual installation](#manual-installation)
 - [Install or update the Codex plugin](#install-or-update-the-codex-plugin)
   - [Install the plugin](#install-the-plugin)
@@ -40,45 +37,20 @@ Reusable developer workflow skills packaged as a skill-only Codex plugin. The `.
 
 ## Install an individual skill
 
-### Codex skill installer
+Choose your agent to copy the commands for one skill or all seven. Each guide also covers project installation, updates, and removal.
 
-Ask Codex to install a skill with:
-
-```text
-$skill-installer install https://github.com/chengchuu/skills/tree/main/skills/prefer-mazey
-```
-
-The installed skill becomes available to Codex on the next turn.
-
-### GitHub Copilot app
-
-Install `prefer-mazey` in the GitHub Copilot app's user skill directory:
-
-```bash
-git clone --depth 1 https://github.com/chengchuu/skills.git /tmp/cheng-skills
-mkdir -p "$HOME/Library/Application Support/com.github.githubapp/app-skills"
-cp -R /tmp/cheng-skills/skills/prefer-mazey \
-  "$HOME/Library/Application Support/com.github.githubapp/app-skills/"
-rm -rf /tmp/cheng-skills
-```
-
-### WorkBuddy AI
-
-Install `prefer-mazey` into WorkBuddy AI's user-level skill directory:
-
-```bash
-git clone --depth 1 https://github.com/chengchuu/skills.git /tmp/cheng-skills
-mkdir -p "$HOME/.workbuddy-ai/skills"
-cp -R /tmp/cheng-skills/skills/prefer-mazey \
-  "$HOME/.workbuddy-ai/skills/"
-rm -rf /tmp/cheng-skills
-```
-
-For project-scoped installation, replace the target path with `<workspace>/.workbuddy-ai/skills/<skill-name>`. User-level skills are available across all projects; project-level skills are visible only within that project's workspace.
-
-The skill structure (`SKILL.md` with YAML frontmatter, `references/`, `scripts/`) is directly compatible with WorkBuddy AI. No additional manifest or conversion is required. Start a new WorkBuddy AI conversation after installation so the skill is discovered and loaded.
+| Agent installation guide                                             | User skill directory                                            |
+|:---------------------------------------------------------------------|:----------------------------------------------------------------|
+| [Codex CLI](guides/installation/CODEX.read.md)                       | `~/.agents/skills`                                              |
+| [Claude Code](guides/installation/CLAUDE_CODE.read.md)               | `~/.claude/skills`                                              |
+| [Grok CLI](guides/installation/GROK_CLI.read.md)                     | `~/.grok/skills`                                                |
+| [GitHub Copilot CLI](guides/installation/GITHUB_COPILOT_CLI.read.md) | `~/.copilot/skills`                                             |
+| [GitHub Copilot app](guides/installation/GITHUB_COPILOT_APP.read.md) | `~/Library/Application Support/com.github.githubapp/app-skills` |
+| [WorkBuddy AI](guides/installation/WORKBUDDY_AI.read.md)             | `~/.workbuddy-ai/skills`                                        |
 
 ### Manual installation
+
+Use these paths for agents that read `.agents/skills/`, such as Codex CLI. For other agents, use the paths in the corresponding guide.
 
 Download or copy the complete `skills/<skill-name>/` directory without selecting individual files.
 

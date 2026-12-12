@@ -2,14 +2,11 @@
 
 本仓库将可复用的开发工作流技能发布为纯技能 Codex 插件。`.codex-plugin/plugin.json` 清单指向 `skills/` 下相互独立的技能，不配置应用、连接器、MCP 服务器或钩子。
 
+<!-- omit from toc -->
 ## 目录
 
-- [目录](#目录)
 - [可用技能](#可用技能)
 - [安装单个技能](#安装单个技能)
-  - [Codex Skill Installer](#codex-skill-installer)
-  - [GitHub Copilot app](#github-copilot-app)
-  - [WorkBuddy AI](#workbuddy-ai)
   - [手动安装](#手动安装)
 - [安装或更新 Codex 插件](#安装或更新-codex-插件)
   - [安装插件](#安装插件)
@@ -40,45 +37,20 @@
 
 ## 安装单个技能
 
-### Codex Skill Installer
+选择对应的安装指南，复制安装单个技能或全部七个技能的命令。各指南还介绍了如何在项目中安装、更新和卸载技能。
 
-让 Codex 使用技能的直接 URL 安装技能：
-
-```text
-$skill-installer install https://github.com/chengchuu/skills/tree/main/skills/prefer-mazey
-```
-
-安装完成后，该技能会在 Codex 的下一轮对话中生效。
-
-### GitHub Copilot app
-
-将 `prefer-mazey` 安装到 GitHub Copilot app 的用户技能目录：
-
-```bash
-git clone --depth 1 https://github.com/chengchuu/skills.git /tmp/cheng-skills
-mkdir -p "$HOME/Library/Application Support/com.github.githubapp/app-skills"
-cp -R /tmp/cheng-skills/skills/prefer-mazey \
-  "$HOME/Library/Application Support/com.github.githubapp/app-skills/"
-rm -rf /tmp/cheng-skills
-```
-
-### WorkBuddy AI
-
-将 `prefer-mazey` 安装到 WorkBuddy AI 的用户级技能目录：
-
-```bash
-git clone --depth 1 https://github.com/chengchuu/skills.git /tmp/cheng-skills
-mkdir -p "$HOME/.workbuddy-ai/skills"
-cp -R /tmp/cheng-skills/skills/prefer-mazey \
-  "$HOME/.workbuddy-ai/skills/"
-rm -rf /tmp/cheng-skills
-```
-
-如需安装到项目范围，请将目标路径替换为 `<workspace>/.workbuddy-ai/skills/<skill-name>`。用户级技能在所有项目中可用；项目级技能仅在该项目的工作区内可见。
-
-技能结构（`SKILL.md` 及 YAML 前置元数据、`references/`、`scripts/`）与 WorkBuddy AI 直接兼容，无需额外的清单文件或格式转换。安装后请新建一个 WorkBuddy AI 对话，以便发现并加载该技能。
+| 智能体安装指南 (英文)                                                | 用户级技能目录                                                  |
+|:---------------------------------------------------------------------|:----------------------------------------------------------------|
+| [Codex CLI](guides/installation/CODEX.read.md)                       | `~/.agents/skills`                                              |
+| [Claude Code](guides/installation/CLAUDE_CODE.read.md)               | `~/.claude/skills`                                              |
+| [Grok CLI](guides/installation/GROK_CLI.read.md)                     | `~/.grok/skills`                                                |
+| [GitHub Copilot CLI](guides/installation/GITHUB_COPILOT_CLI.read.md) | `~/.copilot/skills`                                             |
+| [GitHub Copilot app](guides/installation/GITHUB_COPILOT_APP.read.md) | `~/Library/Application Support/com.github.githubapp/app-skills` |
+| [WorkBuddy AI](guides/installation/WORKBUDDY_AI.read.md)             | `~/.workbuddy-ai/skills`                                        |
 
 ### 手动安装
+
+以下路径适用于 Codex CLI 等支持 `.agents/skills/` 的智能体。其他智能体请使用对应指南中的路径。
 
 下载或复制完整的 `skills/<skill-name>/` 目录，不要只选择其中的部分文件。
 
