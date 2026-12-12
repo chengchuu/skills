@@ -2,6 +2,80 @@
 
 Handwritten examples are preserved as style evidence. Metadata uses `unknown` when the source does not support a narrower value. Do not transfer example facts into a new entry.
 
+## Example: 25-0602-Those-Round-Little-Eyes
+
+- Source heading: `25-0602-Those-Round-Little-Eyes`
+- Source date: 2025-06-02
+- Version: none
+- Category: Companionship and affection
+- Secondary category: Round-eyed gaze
+- Languages: zh-CN, en, ja-JP
+- Pet identity: 嘟嘟
+- Format: Vlog
+- BGM: Somewhere Only We Know
+- Mood: Cute
+- Tone: Gentle
+- Pet behavior: Sitting on the floor and looking at the owner
+- Pet activity: Sitting on the floor and looking at the owner
+- Health-related status: Not stated
+- Content type: Real-life
+- Platform: 多平台
+- Source path: `sources/pet-diary-notes/pet.md` (historical path: `temp/pet-examples/pet.md`)
+
+### Chinese
+
+#### Title
+
+圆溜溜的小眼神
+
+#### Description
+
+毛茸茸的小猫坐在地板上望着我。
+
+#### BGM
+
+Somewhere Only We Know
+
+#### Hashtags
+
+#小猫 #猫咪日常 #猫咪 #宠物日记
+
+### English
+
+#### Title
+
+Those Round Little Eyes
+
+#### Description
+
+The fluffy kitten sits on the floor, looking at me with wide, round eyes.
+
+#### BGM
+
+Somewhere Only We Know
+
+#### Hashtags
+
+#Kitten #CatLife #PetDiary
+
+### Japanese
+
+#### Title
+
+まんまるおめめ
+
+#### Description
+
+ふわふわの子猫が床にちょこんと座って、まんまるな目で私を見つめている。
+
+#### BGM
+
+Somewhere Only We Know
+
+#### Hashtags
+
+#子猫 #猫のいる暮らし #まんまるおめめ #ペット日記
+
 ## Example: 26-0808-A-Curious-Look
 
 - Source heading: `26-0808-A-Curious-Look`

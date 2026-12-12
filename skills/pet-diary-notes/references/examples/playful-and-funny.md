@@ -76,6 +76,80 @@ Crazy Frog
 
 #子猫 #猫のいる暮らし #猫と遊ぶ #ペット日記
 
+## Example: 25-0714-Couch-Time-Playtime
+
+- Source heading: `25-0714-Couch-Time-Playtime`
+- Source date: 2025-07-14
+- Version: none
+- Category: Playful and funny
+- Secondary category: Couch playtime
+- Languages: zh-CN, en, ja-JP
+- Pet identity: 嘟嘟
+- Format: Vlog
+- BGM: Somewhere Only We Know
+- Mood: Lively
+- Tone: Playful
+- Pet behavior: Playing on the couch and tilting the head up to look
+- Pet activity: Playing on the couch and tilting the head up to look
+- Health-related status: Not stated
+- Content type: Real-life
+- Platform: 多平台
+- Source path: `sources/pet-diary-notes/pet.md` (historical path: `temp/pet-examples/pet.md`)
+
+### Chinese
+
+#### Title
+
+沙发上的玩耍时间
+
+#### Description
+
+小猫在沙发上玩耍，仰着毛茸茸的小脑袋往上看。
+
+#### BGM
+
+Somewhere Only We Know
+
+#### Hashtags
+
+#猫咪日常 #小猫 #猫咪玩耍 #宠物日记
+
+### English
+
+#### Title
+
+Couch Time, Playtime
+
+#### Description
+
+The kitten plays on the couch, tilting her fluffy little head up to look.
+
+#### BGM
+
+Somewhere Only We Know
+
+#### Hashtags
+
+#Kitten #PlayfulCat #CatLife #PetDiary
+
+### Japanese
+
+#### Title
+
+ソファで遊ぶひととき
+
+#### Description
+
+ソファで遊ぶ子猫が、ふわふわの小さな頭を上に向けて見上げている。
+
+#### BGM
+
+Somewhere Only We Know
+
+#### Hashtags
+
+#子猫 #猫のいる暮らし #猫と遊ぶ #猫の日
+
 ## Example: 25-0718-Mamamoomama
 
 - Source heading: `25-0718-Mamamoomama`

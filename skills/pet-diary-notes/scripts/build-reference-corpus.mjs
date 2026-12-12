@@ -14,11 +14,29 @@ const trackedSourcePath = "sources/pet-diary-notes/pet.md";
 const historicalSourcePath = "temp/pet-examples/pet.md";
 
 const personalExampleMetadata = new Map([
+  ["25-0601-A-Little-Sofa-Nap", {
+    mood: "Relaxed",
+    tone: "Gentle",
+    format: "Vlog",
+    note: "User-approved multilingual sofa nap case; pet identity 嘟嘟, date, Vlog format, real-life status, platform, and BGM supplied in request context",
+  }],
   ["25-0601-A-Little-Belly-A-Lazy-Nap", {
     mood: "Relaxed",
     tone: "Gentle",
     format: "Vlog",
     note: "User-approved multilingual afternoon nap case; pet identity 嘟嘟, date, Vlog format, real-life status, platform, and BGM supplied in request context",
+  }],
+  ["25-0602-A-Sleepy-Peek", {
+    mood: "Relaxed",
+    tone: "Gentle",
+    format: "Vlog",
+    note: "User-approved multilingual sofa nap case with a sleepy peek and ear twitch; the Chinese description mentions only the eyes opening",
+  }],
+  ["25-0602-Those-Round-Little-Eyes", {
+    mood: "Cute",
+    tone: "Gentle",
+    format: "Vlog",
+    note: "User-provided multilingual Vlog case of the kitten sitting on the floor and looking at the owner",
   }],
   ["25-0603-Paw-Up-Playtime", {
     mood: "Lively",
@@ -31,6 +49,12 @@ const personalExampleMetadata = new Map([
     tone: "Cute",
     format: "Vlog",
     note: "User-provided sofa lounging case; pet identity 嘟嘟, date, Vlog format, real-life status, and platform supplied in request context; Japanese sentence fragment preserved as supplied",
+  }],
+  ["25-0714-Couch-Time-Playtime", {
+    mood: "Lively",
+    tone: "Playful",
+    format: "Vlog",
+    note: "User-provided multilingual couch playtime case with the kitten looking up",
   }],
   ["25-0718-Mamamoomama", {
     mood: "Lively",
@@ -84,7 +108,9 @@ const personalExampleMetadata = new Map([
 
 const groups = {
   "sleep-and-relaxation.md": [
+    ["25-0601-A-Little-Sofa-Nap", "Sofa nap", "Unknown", "Napping on the sofa with a paw stretched out on a blanket"],
     ["25-0601-A-Little-Belly-A-Lazy-Nap", "Afternoon nap", "Unknown", "Napping with the belly rising and falling with each breath"],
+    ["25-0602-A-Sleepy-Peek", "Sofa nap", "Unknown", "Opening the eyes slightly and twitching the ears mid-nap on the sofa"],
     ["25-0610-Little-Paws-Lazy-Lounging", "Lounging with paws stretched out", "Unknown", "Lying on the sofa with paws stretched out"],
     ["26-0407-A-Sleepy-Afternoon", "Belly-up and drowsiness", "Unknown", "Belly-up on a bed"],
     ["26-0225-Blanket-Mode-Activated", "Blanket", "Unknown", "Burrowing and peeking"],
@@ -101,6 +127,7 @@ const groups = {
     ["25-0602 Tired All the Time", "Sofa nap", "Unknown", "Sleeping on a sofa"],
   ],
   "companionship-and-affection.md": [
+    ["25-0602-Those-Round-Little-Eyes", "Round-eyed gaze", "Unknown", "Sitting on the floor and looking at the owner"],
     ["25-0601-A-Quiet-Curious-Gaze", "Curious gaze", "Unknown", "Showing a curious, round-eyed expression"],
     ["26-0808-A-Curious-Look", "Curious gaze", "Unknown", "Looking curiously at the owner"],
     ["26-0207-Completely-Unguarded", "Tucked paws and gaze", "Unknown", "Sitting with paws tucked and looking"],
@@ -121,6 +148,7 @@ const groups = {
   ],
   "playful-and-funny.md": [
     ["25-0603-Paw-Up-Playtime", "Raised-paw playtime", "Unknown", "Raising a paw while playing with the owner"],
+    ["25-0714-Couch-Time-Playtime", "Couch playtime", "Unknown", "Playing on the couch and tilting the head up to look"],
     ["25-0718-Mamamoomama", "Reaching for a small object", "Unknown", "Extending a paw to grab a small object"],
     ["26-0811-Curious-Eyes-Everywhere", "Looking around curiously", "Unknown", "Looking around in different directions"],
     ["25-0724-Bite-Kick-Repeat", "Nibbling and bunny kicks", "Unknown", "Playing, nibbling, and kicking with the hind legs"],

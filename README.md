@@ -2,17 +2,11 @@
 
 Reusable developer workflow skills packaged as a skill-only Codex plugin. The `.codex-plugin/plugin.json` manifest points at independent skills under `skills/` and does not configure apps, connectors, MCP servers, or hooks.
 
+<!-- omit from toc -->
 ## Table of contents
 
-- [Table of contents](#table-of-contents)
 - [Available skills](#available-skills)
-- [Install an individual skill](#install-an-individual-skill)
-  - [Codex skill installer](#codex-skill-installer)
-  - [GitHub Copilot app](#github-copilot-app)
-  - [Manual installation](#manual-installation)
-- [Install or update the Codex plugin](#install-or-update-the-codex-plugin)
-  - [Install the plugin](#install-the-plugin)
-  - [Update the plugin](#update-the-plugin)
+- [Install skills](#install-skills)
 - [Use the skill](#use-the-skill)
   - [`prefer-mazey`](#prefer-mazey)
   - [`prefer-layer`](#prefer-layer)
@@ -37,76 +31,18 @@ Reusable developer workflow skills packaged as a skill-only Codex plugin. The `.
 | `zh-technical-writing`        | Write, translate, polish, and review zh-CN technical articles using formal rules and curated style examples.                                                  |
 | `zh-restaurant-reviews`       | Generate and rewrite factual Simplified Chinese restaurant reviews using curated handwritten examples.                                                        |
 
-## Install an individual skill
+## Install skills
 
-### Codex skill installer
+Choose your agent to copy the commands for one skill or all seven. Each guide also covers project installation, updates, and removal.
 
-Ask Codex to install a skill with:
-
-```text
-$skill-installer install https://github.com/chengchuu/skills/tree/main/skills/prefer-mazey
-```
-
-The installed skill becomes available to Codex on the next turn.
-
-### GitHub Copilot app
-
-Install `prefer-mazey` in the GitHub Copilot app's user skill directory:
-
-```bash
-git clone --depth 1 https://github.com/chengchuu/skills.git /tmp/cheng-skills
-mkdir -p "$HOME/Library/Application Support/com.github.githubapp/app-skills"
-cp -R /tmp/cheng-skills/skills/prefer-mazey \
-  "$HOME/Library/Application Support/com.github.githubapp/app-skills/"
-rm -rf /tmp/cheng-skills
-```
-
-### Manual installation
-
-Download or copy the complete `skills/<skill-name>/` directory without selecting individual files.
-
-- User scope: place it at `$HOME/.agents/skills/<skill-name>`.
-- Repository scope: place it at `<repository>/.agents/skills/<skill-name>`.
-
-Repository scope is appropriate when the workflow is part of a project's shared guidance. User scope makes the skill available across repositories for that user.
-
-For example, manually install the complete public copy of `prefer-layer` as either `$HOME/.agents/skills/prefer-layer/` or `<repository>/.agents/skills/prefer-layer/`. Do not copy only `SKILL.md`; its API map and agent metadata are part of the skill.
-
-## Install or update the Codex plugin
-
-The plugin installs all skills in this repository. The following commands use Codex's default personal marketplace and assume the current directory is this repository's root.
-
-### Install the plugin
-
-Create the personal marketplace entry and plugin directory:
-
-```bash
-python3 "$HOME/.codex/skills/.system/plugin-creator/scripts/create_basic_plugin.py" \
-  cheng-skills \
-  --with-marketplace \
-  --with-skills \
-  --category "Developer Tools"
-```
-
-Copy the plugin into the personal plugin directory, then install it:
-
-```bash
-rsync -a --delete --exclude .git --exclude node_modules ./ "$HOME/plugins/cheng-skills/"
-codex plugin add cheng-skills@personal
-```
-
-### Update the plugin
-
-Refresh the installed source, replace the Codex cachebuster, and reinstall the plugin:
-
-```bash
-rsync -a --delete --exclude .git --exclude node_modules ./ "$HOME/plugins/cheng-skills/"
-python3 "$HOME/.codex/skills/.system/plugin-creator/scripts/update_plugin_cachebuster.py" \
-  "$HOME/plugins/cheng-skills"
-codex plugin add cheng-skills@personal
-```
-
-Start a new Codex task after installation or an update so Codex loads the current plugin and skills.
+| Agent installation guide                                             | User skill directory                                            |
+|:---------------------------------------------------------------------|:----------------------------------------------------------------|
+| [Codex CLI](guides/installation/CODEX.read.md)                       | `~/.agents/skills`                                              |
+| [Claude Code](guides/installation/CLAUDE_CODE.read.md)               | `~/.claude/skills`                                              |
+| [Grok CLI](guides/installation/GROK_CLI.read.md)                     | `~/.grok/skills`                                                |
+| [GitHub Copilot CLI](guides/installation/GITHUB_COPILOT_CLI.read.md) | `~/.copilot/skills`                                             |
+| [GitHub Copilot app](guides/installation/GITHUB_COPILOT_APP.read.md) | `~/Library/Application Support/com.github.githubapp/app-skills` |
+| [WorkBuddy AI](guides/installation/WORKBUDDY_AI.read.md)             | `~/.workbuddy-ai/skills`                                        |
 
 ## Use the skill
 
@@ -161,19 +97,19 @@ Codex may select `design-project-architecture` when a request asks to choose a p
 
 ### `pet-diary-notes`
 
+`Platform` and `Content type` are optional. They default to `Cross-platform` and `Real-life`, respectively.
+
 ```text
 $pet-diary-notes
 
-根据以下场景生成中文、英文和日文宠物日记文案：
+Write diary-style captions in Chinese, English, and Japanese for the following pet scene:
 
-- 宠物：嘟嘟
-- 内容形式：Vlog
-- 场景：趴在窗边看雨
-- 氛围：安静、治愈
-- 内容类型：Real-life
-- 日期：2025-03-07
-- 平台：多平台
-- BGM：未指定
+- Pet: Dudu
+- Format: Vlog
+- Scene: Lying by the window watching the rain
+- Mood: Quiet and soothing
+- Date: 2025-03-07
+- BGM: Not specified
 ```
 
 Codex may select `pet-diary-notes` for requests such as:

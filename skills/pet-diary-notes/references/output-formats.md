@@ -2,6 +2,8 @@
 
 Use only requested sections. Labels may be `zh`, `en`, and `jp` when the user follows the source convention.
 
+Across all formats, `Platform` defaults to `Cross-platform` and `Content type` defaults to `Real-life`. Both labels are optional. Honor platform instructions and fictional or AI-generated context in the request or source text.
+
 ## Pet-name behavior
 
 - Treat a supplied pet name as identity context only.
@@ -69,8 +71,8 @@ jp:
 
 ## Full multilingual entry
 
-- Required: scene, requested languages, real-life or generated status.
-- Optional: pet identity, diary/Plog/Vlog form, platform, mood, BGM, tags, compact tags.
+- Required: scene and requested languages.
+- Optional: pet identity, diary/Plog/Vlog form, platform, content type, mood, BGM, tags, compact tags.
 - Order within each language: title, description, BGM if supplied, spaced hashtags, compact hashtags if requested.
 - Recommended length: title plus exactly one description sentence and 4–10 relevant tags per language.
 - Mistake to avoid: changing the scene, proper nouns, or fictional status between languages.
@@ -92,20 +94,20 @@ jp:
 
 ## Platform-ready photo caption
 
-- Required: photo facts, platform, and target language.
-- Optional: title, sequence, BGM note, pet identity, and tags.
+- Required: photo facts and target language.
+- Optional: platform, title, sequence, BGM note, pet identity, and tags.
 - Do not add video-specific wording, movement, audio, or `#shorts`.
 - For multi-photo Plogs, follow the supplied photo order without inventing transitions.
 
 ## Platform-ready video caption
 
-- Required: platform, scene, language.
-- Optional: title, BGM, pet identity, tags.
+- Required: scene and target language.
+- Optional: platform, title, BGM, pet identity, tags.
 - YouTube Shorts: keep the opening immediate; `#shorts` is allowed when requested or clearly part of the format.
 - TikTok and Instagram Reels: favor a fast hook and a small relevant tag set; do not invent trending audio.
 - 小红书: a concise title and natural Chinese body may use restrained emoji and scene-specific tags.
 - Bilibili: favor a clear searchable title and concise description; do not add platform slang automatically.
-- Other/unknown: follow the user's explicit schema and avoid platform-only tags.
+- Cross-platform or other: follow the user's explicit schema and avoid platform-only tags.
 
 ## Milestone note
 
@@ -126,7 +128,7 @@ jp:
 
 ## AI-generated story note
 
-- Required: generated/fictional status, scene, genre, languages.
+- Required: a scene identified as generated or fictional in the request or source, genre, and languages.
 - Optional: real pet identity, version, location setting, BGM, cinematic tone.
 - Clearly separate real identity facts from the fictional visual event.
 - Preserve `v01`, `v02`, or other version labels when supplied.

@@ -9,6 +9,13 @@ Create natural `zh-CN`, `en`, and `ja-JP` diary-style captions, short pet record
 
 ## Workflow
 
+`Platform` and `Content type` are optional. Apply each default independently unless the request or source material specifies otherwise:
+
+- `Platform`: `Cross-platform`. Unless the user requests alternatives, write one version per requested language. Preserve supplied campaign tags, but do not add platform-specific tags or formatting by default.
+- `Content type`: `Real-life`. Preserve any indication that the scene is AI-generated or fictional, even without a label.
+
+Do not ask for either label just because it is missing.
+
 1. Identify the requested languages, target platform, artifact type, content form (`plog`, `vlog`, `photo-caption`, `video-caption`, or general `diary-note`), length, and whether the scene is real-life or AI-generated. Identify category, mood, and tone only when supported. For AI-generated content only, retain an explicitly supplied setting or location; never collect country, region, city, or real-life location metadata.
 2. Extract only supplied facts. Retain exact pet names for identity and grammatical gender, but include a name in the artifact only when the user explicitly requests naming or branding. Preserve dates, AI setting names, BGM titles, health facts, campaign tags, and version identifiers.
 3. Read [references/README.md](references/README.md) and follow its progressive routing.

@@ -2,17 +2,11 @@
 
 本仓库将可复用的开发工作流技能发布为纯技能 Codex 插件。`.codex-plugin/plugin.json` 清单指向 `skills/` 下相互独立的技能，不配置应用、连接器、MCP 服务器或钩子。
 
+<!-- omit from toc -->
 ## 目录
 
-- [目录](#目录)
 - [可用技能](#可用技能)
-- [安装单个技能](#安装单个技能)
-  - [Codex Skill Installer](#codex-skill-installer)
-  - [GitHub Copilot app](#github-copilot-app)
-  - [手动安装](#手动安装)
-- [安装或更新 Codex 插件](#安装或更新-codex-插件)
-  - [安装插件](#安装插件)
-  - [更新插件](#更新插件)
+- [安装技能](#安装技能)
 - [使用技能](#使用技能)
   - [`prefer-mazey`](#prefer-mazey)
   - [`prefer-layer`](#prefer-layer)
@@ -37,76 +31,18 @@
 | `zh-technical-writing`        | 根据正式规范和精选风格案例，编写、翻译、润色和审阅简体中文技术文章。                         |
 | `zh-restaurant-reviews`       | 根据精选人工撰写案例，生成和改写基于事实的简体中文餐厅评价。                                 |
 
-## 安装单个技能
+## 安装技能
 
-### Codex Skill Installer
+选择对应的安装指南，复制安装单个技能或全部七个技能的命令。各指南还介绍了如何在项目中安装、更新和卸载技能。
 
-让 Codex 使用技能的直接 URL 安装技能：
-
-```text
-$skill-installer install https://github.com/chengchuu/skills/tree/main/skills/prefer-mazey
-```
-
-安装完成后，该技能会在 Codex 的下一轮对话中生效。
-
-### GitHub Copilot app
-
-将 `prefer-mazey` 安装到 GitHub Copilot app 的用户技能目录：
-
-```bash
-git clone --depth 1 https://github.com/chengchuu/skills.git /tmp/cheng-skills
-mkdir -p "$HOME/Library/Application Support/com.github.githubapp/app-skills"
-cp -R /tmp/cheng-skills/skills/prefer-mazey \
-  "$HOME/Library/Application Support/com.github.githubapp/app-skills/"
-rm -rf /tmp/cheng-skills
-```
-
-### 手动安装
-
-下载或复制完整的 `skills/<skill-name>/` 目录，不要只选择其中的部分文件。
-
-- 用户范围：放入 `$HOME/.agents/skills/<skill-name>`。
-- 仓库范围：放入 `<repository>/.agents/skills/<skill-name>`。
-
-当工作流属于项目的共享规范时，适合安装到仓库范围。安装到用户范围后，当前用户可以在多个仓库中使用该技能。
-
-例如，将 `prefer-layer` 的完整公开副本安装到 `$HOME/.agents/skills/prefer-layer/` 或 `<repository>/.agents/skills/prefer-layer/`。不要只复制 `SKILL.md`；API 映射和智能体元数据也属于该技能。
-
-## 安装或更新 Codex 插件
-
-该插件会安装本仓库中的全部技能。以下命令使用 Codex 的默认个人市场，并假定当前目录为本仓库根目录。
-
-### 安装插件
-
-创建个人市场条目和插件目录：
-
-```bash
-python3 "$HOME/.codex/skills/.system/plugin-creator/scripts/create_basic_plugin.py" \
-  cheng-skills \
-  --with-marketplace \
-  --with-skills \
-  --category "Developer Tools"
-```
-
-将插件复制到个人插件目录，然后安装插件：
-
-```bash
-rsync -a --delete --exclude .git --exclude node_modules ./ "$HOME/plugins/cheng-skills/"
-codex plugin add cheng-skills@personal
-```
-
-### 更新插件
-
-刷新已安装的源文件，替换 Codex 缓存破坏标记，然后重新安装插件：
-
-```bash
-rsync -a --delete --exclude .git --exclude node_modules ./ "$HOME/plugins/cheng-skills/"
-python3 "$HOME/.codex/skills/.system/plugin-creator/scripts/update_plugin_cachebuster.py" \
-  "$HOME/plugins/cheng-skills"
-codex plugin add cheng-skills@personal
-```
-
-安装或更新后，请新建一个 Codex 任务，以便 Codex 加载当前插件和技能。
+| 智能体安装指南 (英文)                                                | 用户级技能目录                                                  |
+|:---------------------------------------------------------------------|:----------------------------------------------------------------|
+| [Codex CLI](guides/installation/CODEX.read.md)                       | `~/.agents/skills`                                              |
+| [Claude Code](guides/installation/CLAUDE_CODE.read.md)               | `~/.claude/skills`                                              |
+| [Grok CLI](guides/installation/GROK_CLI.read.md)                     | `~/.grok/skills`                                                |
+| [GitHub Copilot CLI](guides/installation/GITHUB_COPILOT_CLI.read.md) | `~/.copilot/skills`                                             |
+| [GitHub Copilot app](guides/installation/GITHUB_COPILOT_APP.read.md) | `~/Library/Application Support/com.github.githubapp/app-skills` |
+| [WorkBuddy AI](guides/installation/WORKBUDDY_AI.read.md)             | `~/.workbuddy-ai/skills`                                        |
 
 ## 使用技能
 
@@ -161,19 +97,19 @@ Requirements:
 
 ### `pet-diary-notes`
 
+`Platform` 和 `Content type` 均为可选项，默认值分别为 `Cross-platform` (多平台) 和 `Real-life` (真实生活)。
+
 ```text
 $pet-diary-notes
 
-根据以下场景生成中文、英文和日文宠物日记文案：
+Write diary-style captions in Chinese, English, and Japanese for the following pet scene:
 
-- 宠物：嘟嘟
-- 内容形式：Vlog
-- 场景：趴在窗边看雨
-- 氛围：安静、治愈
-- 内容类型：Real-life
-- 日期：2025-03-07
-- 平台：多平台
-- BGM：未指定
+- Pet: Dudu
+- Format: Vlog
+- Scene: Lying by the window watching the rain
+- Mood: Quiet and soothing
+- Date: 2025-03-07
+- BGM: Not specified
 ```
 
 以下请求可以激活 `pet-diary-notes`：

@@ -3,10 +3,14 @@
 
 **Table of Contents:**
 
+- [25-0601-A-Little-Sofa-Nap](#25-0601-a-little-sofa-nap)
 - [25-0601-A-Little-Belly-A-Lazy-Nap](#25-0601-a-little-belly-a-lazy-nap)
+- [25-0602-A-Sleepy-Peek](#25-0602-a-sleepy-peek)
+- [25-0602-Those-Round-Little-Eyes](#25-0602-those-round-little-eyes)
 - [25-0603-Paw-Up-Playtime](#25-0603-paw-up-playtime)
 - [25-0610-Little-Paws-Lazy-Lounging](#25-0610-little-paws-lazy-lounging)
 - [25-0703-A-Quiet-Grooming-Break](#25-0703-a-quiet-grooming-break)
+- [25-0714-Couch-Time-Playtime](#25-0714-couch-time-playtime)
 - [25-0718-Mamamoomama](#25-0718-mamamoomama)
 - [25-0724-Bite-Kick-Repeat](#25-0724-bite-kick-repeat)
 - [26-0811-Curious-Eyes-Everywhere](#26-0811-curious-eyes-everywhere)
@@ -75,6 +79,26 @@
 - [26-0319 AI Phone v03](#26-0319-ai-phone-v03)
 - [26-0318 AI Phone v01](#26-0318-ai-phone-v01)
 
+## 25-0601-A-Little-Sofa-Nap
+
+zh:
+沙发午睡时间
+小猫在沙发上睡午觉，一只小爪子伸在软软的毯子上。
+BGM: death bed
+#小猫 #猫咪日常 #猫咪午睡 #宠物日记
+
+en:
+A Little Sofa Nap
+She naps on the sofa with one little paw stretched out on the soft blanket.
+BGM: death bed
+#Kitten #CatLife #KittenNap #PetDiary
+
+jp:
+ソファでお昼寝
+子猫がソファでお昼寝中、ふわふわの毛布に小さな前足を伸ばしている。
+BGM: death bed
+#子猫 #猫のいる暮らし #お昼寝猫 #ペット日記
+
 ## 25-0601-A-Little-Belly-A-Lazy-Nap
 
 zh:
@@ -94,6 +118,46 @@ jp:
 子猫がのんびりお昼寝していて、呼吸に合わせて小さなおなかがゆっくり上下している。
 BGM: death bed
 #猫のいる暮らし #子猫 #お昼寝 #猫の日常
+
+## 25-0602-A-Sleepy-Peek
+
+zh:
+午睡时，耳朵动了动
+小猫在沙发上睡午觉，微微睁开眼。
+BGM: death bed
+#小猫 #猫咪日常 #猫咪午睡 #宠物日记
+
+en:
+A Sleepy Peek
+Mid-nap on the sofa, the kitten opens her eyes just a sliver and gives her ears a little twitch.
+BGM: death bed
+#Kitten #CatLife #CatNap #PetDiary
+
+jp:
+お昼寝中に耳がぴくり
+ソファでお昼寝中の子猫が、うっすら目を開けて耳をぴくっと動かした。
+BGM: death bed
+#子猫 #猫のいる暮らし #お昼寝猫 #ペット日記
+
+## 25-0602-Those-Round-Little-Eyes
+
+zh:
+圆溜溜的小眼神
+毛茸茸的小猫坐在地板上望着我。
+BGM: Somewhere Only We Know
+#小猫 #猫咪日常 #猫咪 #宠物日记
+
+en:
+Those Round Little Eyes
+The fluffy kitten sits on the floor, looking at me with wide, round eyes.
+BGM: Somewhere Only We Know
+#Kitten #CatLife #PetDiary
+
+jp:
+まんまるおめめ
+ふわふわの子猫が床にちょこんと座って、まんまるな目で私を見つめている。
+BGM: Somewhere Only We Know
+#子猫 #猫のいる暮らし #まんまるおめめ #ペット日記
 
 ## 25-0603-Paw-Up-Playtime
 
@@ -153,6 +217,26 @@ jp:
 ソファで毛づくろい
 ソファに寝そべって顔を下げ、静かにふわふわの毛をなめてお手入れ中。
 #猫 #猫のいる暮らし #毛づくろい #ペット日記
+
+## 25-0714-Couch-Time-Playtime
+
+zh:
+沙发上的玩耍时间
+小猫在沙发上玩耍，仰着毛茸茸的小脑袋往上看。
+BGM: Somewhere Only We Know
+#猫咪日常 #小猫 #猫咪玩耍 #宠物日记
+
+en:
+Couch Time, Playtime
+The kitten plays on the couch, tilting her fluffy little head up to look.
+BGM: Somewhere Only We Know
+#Kitten #PlayfulCat #CatLife #PetDiary
+
+jp:
+ソファで遊ぶひととき
+ソファで遊ぶ子猫が、ふわふわの小さな頭を上に向けて見上げている。
+BGM: Somewhere Only We Know
+#子猫 #猫のいる暮らし #猫と遊ぶ #猫の日
 
 ## 25-0718-Mamamoomama
 
