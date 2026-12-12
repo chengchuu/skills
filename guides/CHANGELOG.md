@@ -2,6 +2,13 @@
 
 All notable changes to this repository will be documented here.
 
+## 0.15.0 - 2026-12-12
+
+- Added installation guides for six AI agents, including Codex plugin setup and updates.
+- Made `Platform` and `Content type` optional in `pet-diary-notes`, with `Cross-platform` and `Real-life` as the respective defaults.
+- Added multilingual pet diary examples and four Shanghai fast-food reviews.
+- Clarified command placeholder quoting and shell safety in the technical-writing skills.
+
 ## 0.14.0 - 2026-11-15
 
 - Refined `en-technical-writing` with concise PR, issue, and reproduction guidance, relevant validation reporting, and personal style preferences.
