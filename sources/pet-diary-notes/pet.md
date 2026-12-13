@@ -7,6 +7,7 @@
 - [25-0601-A-Little-Belly-A-Lazy-Nap](#25-0601-a-little-belly-a-lazy-nap)
 - [25-0602-A-Sleepy-Peek](#25-0602-a-sleepy-peek)
 - [25-0602-Those-Round-Little-Eyes](#25-0602-those-round-little-eyes)
+- [25-0603-Kitty-Little-Disco](#25-0603-kitty-little-disco)
 - [25-0603-Paw-Up-Playtime](#25-0603-paw-up-playtime)
 - [25-0610-Little-Paws-Lazy-Lounging](#25-0610-little-paws-lazy-lounging)
 - [25-0703-A-Quiet-Grooming-Break](#25-0703-a-quiet-grooming-break)
@@ -158,6 +159,26 @@ jp:
 ふわふわの子猫が床にちょこんと座って、まんまるな目で私を見つめている。
 BGM: Somewhere Only We Know
 #子猫 #猫のいる暮らし #まんまるおめめ #ペット日記
+
+## 25-0603-Kitty-Little-Disco
+
+zh:
+小猫的迷你派对
+音乐响起，彩色灯光映在毛茸茸的小脸上，圆溜溜的眼睛也亮晶晶的。
+BGM: Rock That Body
+#小猫 #猫咪日常 #萌宠 #宠物日记
+
+en:
+Kitty Little Disco
+With the music playing, colorful lights shine on her fluffy little face and sparkle in her round eyes.
+BGM: Rock That Body
+#Kitten #CatLife #KittyDisco #CatVlog
+
+jp:
+子猫のミニパーティー
+音楽が流れる中、カラフルな光に照らされて、まんまるなおめめもキラキラ。
+BGM: Rock That Body
+#子猫 #猫のいる暮らし #キラキラおめめ #ペット日記
 
 ## 25-0603-Paw-Up-Playtime
 

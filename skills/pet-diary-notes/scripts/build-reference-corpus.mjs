@@ -38,6 +38,12 @@ const personalExampleMetadata = new Map([
     format: "Vlog",
     note: "User-provided multilingual Vlog case of the kitten sitting on the floor and looking at the owner",
   }],
+  ["25-0603-Kitty-Little-Disco", {
+    mood: "Playful",
+    tone: "Stylized",
+    format: "Vlog",
+    note: "User-provided multilingual Vlog case with colored lights reflected in the kitten's eyes",
+  }],
   ["25-0603-Paw-Up-Playtime", {
     mood: "Lively",
     tone: "Playful",
@@ -188,6 +194,7 @@ const groups = {
   ],
   "costume-and-music.md": [
     ["25-0831 Cat in a Flying Hat", "Costume", "Unknown", "Wearing a flying hat"],
+    ["25-0603-Kitty-Little-Disco", "Music and colored light", "Unknown", "Looking up under colored lights"],
     ["25-0603 Rock That Body", "Music and colored light", "Unknown", "Moving under colored lights"],
   ],
   "ai-storytelling.md": [
