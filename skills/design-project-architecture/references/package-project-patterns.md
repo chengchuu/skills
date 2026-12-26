@@ -25,7 +25,7 @@ Do not collapse identifiers that have different constraints. Package names, repo
 
 Keep build-only configuration out of the published runtime. Provide a browser-safe subset through an explicit build boundary when a site needs configuration at runtime.
 
-Use `pnpm install`, `pnpm add`, `pnpm update`, and `pnpm remove` only for local dependency operations. Use npm for local development and lifecycle commands, such as `npm run <script>` and `npm pack`. Assume developers provision the tools themselves; do not add a `packageManager` field, Corepack bootstrap, or repository-owned installer. In GitHub Actions, use `npm install` and `npm run <script>` without npm dependency caching. Do not use `npm ci`. Preserve an existing lockfile policy, and leave a greenfield tracking policy as an explicit team decision rather than inferring it from the selected local or online command.
+Follow the [package-manager policy](github-actions-delivery.md#package-manager-boundary) for local development, packaging, CI, and lockfile decisions.
 
 ## Preserve the Consumer Contract
 
@@ -56,7 +56,7 @@ maintained source and configuration
 
 Generated directories are outputs, not editing surfaces. Change their owning source or build step, regenerate them, and verify the final artifact.
 
-When a public site is part of the project, keep its canonical route registry in maintained configuration. Derive page metadata, generated-documentation metadata, `robots.txt`, and `sitemap.xml` from that registry. Do not infer indexable routes by scanning every generated HTML file, and keep production page URLs distinct from asset paths that must work under the deployment base path.
+For public sites, derive metadata for site pages and generated documentation from the same [canonical route registry](frontend-seo-delivery.md#define-one-canonical-route-registry).
 
 ## Customize in Dependency Order
 
@@ -83,7 +83,7 @@ Choose checks that prove the actual contract:
 - confirm development-only frameworks and site code are absent from the runtime artifact;
 - test examples against the public API rather than duplicated behavior;
 - inspect generated documentation and hosted subpath links;
-- validate SEO titles, descriptions, self-canonicals, factual social and structured data, crawler files, manifest, icons, service-worker scope, cache lifecycle, and update behavior when those features exist;
+- run the [SEO checks](frontend-seo-delivery.md#build-and-validation-flow) and verify the manifest, icons, service-worker scope, cache lifecycle, and update behavior where applicable;
 - preview the deployable output under its real base path;
 - verify release and deployment workflows without publishing or deploying unless authorized.
 

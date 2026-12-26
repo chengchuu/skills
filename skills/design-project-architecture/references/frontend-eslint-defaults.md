@@ -30,7 +30,56 @@ Use the following nine framework-neutral rules in a legacy ESLint configuration 
 }
 ```
 
-This baseline requires semicolons, double-quoted strings, two-space indentation, indented `case` clauses, multiline trailing commas, final newlines, spaced line comments, spaces inside object and array brackets, and multiline imports with at least four members.
+This baseline requires semicolons, double-quoted strings, two-space indentation, indented `case` clauses, multiline trailing commas, final newlines, spaced line comments, and spaces inside object and array brackets. For named imports, `object-curly-newline` requires line breaks inside the braces when they contain at least four named specifiers or their contents span multiple lines. A default import does not count toward the threshold.
+
+## Rule Examples
+
+Semicolons, double quotes, and indentation:
+
+```js
+const value = 1;
+const message = "Hello";
+
+switch (status) {
+  case "ready":
+    start();
+    break;
+}
+```
+
+Multiline trailing commas, spaced comments, and bracket spacing:
+
+<!-- prettier-ignore -->
+```js
+const values = [
+  "first",
+  "second",
+];
+```
+
+```js
+// Explain the non-obvious behavior.
+const options = { enabled: true };
+```
+
+<!-- prettier-ignore -->
+```js
+const values = [ "first", "second" ];
+```
+
+Imports with at least four named specifiers:
+
+<!-- prettier-ignore -->
+```js
+import {
+  first,
+  second,
+  third,
+  fourth,
+} from "example-package";
+```
+
+The `eol-last` rule requires a final newline in each file.
 
 ## Precedence and Adoption
 

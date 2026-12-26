@@ -2,6 +2,16 @@
 
 All notable changes to this repository will be documented here.
 
+## 0.16.0 - 2026-12-26
+
+- Added guidance for reusable prompts and self-contained Codex handoffs to `en-technical-writing`.
+- Included English reference checks in `npm run validate` and fixed how the validator handles nested Markdown fences and links in examples.
+- Added versioned GitHub Pages and npm trusted publishing workflows to `design-project-architecture`.
+- Moved the standalone ESLint guide into the [frontend ESLint reference](../skills/design-project-architecture/references/frontend-eslint-defaults.md).
+- Refined `zh-technical-writing` guidance on article structure, repetition, and terminology.
+- Updated the `prefer-mazey` API map to cover 12 restored, deprecated helpers.
+- Added a trilingual music Vlog example to `pet-diary-notes`.
+
 ## 0.15.0 - 2026-12-12
 
 - Added installation guides for six AI agents, including Codex plugin setup and updates.

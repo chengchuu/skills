@@ -1,6 +1,6 @@
 # Frontend Browser Theme Color
 
-Use this guidance when an architecture controls browser `theme-color`, resolves light and dark preferences, initializes a theme before application mount, or synchronizes later user and system changes. Preserve an existing maintained lifecycle. For a greenfield project using the bundled blue preset, prefer the brand-primary color as the initial and failure fallback, then use the resolved surface color after initialization.
+Use this guidance for browser `theme-color`, early theme initialization, and changes to user or system preferences. Preserve the project's existing theme lifecycle.
 
 ## State Model
 
@@ -29,13 +29,7 @@ Apply the initial resolved theme early enough to avoid an avoidable wrong-theme 
 
 Maintain exactly one application-controlled `<meta name="theme-color">` element. The browser-standard interface consists of `name="theme-color"` and its `content` value. Custom `data-*` attributes may hold light and dark configuration for application code, but browsers do not interpret or switch those values automatically.
 
-For the blue preset, use:
-
-- `#4d8ffb` as the static brand-first default and failure fallback;
-- `#ffffff` after resolving light mode;
-- `#141414` after resolving dark mode.
-
-Brand-first fallback is a conditional greenfield preference. Use a surface-first static value instead when browser chrome must match the default page surface without JavaScript. Keep web app manifest colors as a separate build or product contract; changing runtime metadata does not rewrite an already fetched manifest.
+For new projects using the blue preset, use its [browser and PWA colors](frontend-blue-theme-preset.md#browser-and-pwa-colors) for the static fallback and resolved surfaces. Changing runtime metadata does not rewrite an already fetched manifest.
 
 ## Apply and Synchronize
 

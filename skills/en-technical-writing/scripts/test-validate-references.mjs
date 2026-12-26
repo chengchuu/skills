@@ -66,7 +66,7 @@ for (const [file, diagnostic] of [
   );
 }
 
-for (const reference of ['issues.md', 'profiles/react-issues.md']) {
+for (const reference of ['issues.md', 'profiles/react-issues.md', 'prompts.md']) {
   await runCase(
     `rejects missing ${reference}`,
     async fixtureRoot => {
@@ -91,6 +91,22 @@ for (const reference of ['issues.md', 'profiles/react-issues.md']) {
     );
   }
 }
+
+await runCase(
+  'rejects prompt registrations that appear only in examples or plain text',
+  async fixtureRoot => {
+    for (const file of ['README.md', 'source-manifest.md']) {
+      const target = path.join(fixtureRoot, 'references', file);
+      const content = await readFile(target, 'utf8');
+      await writeFile(target, content.replaceAll('(prompts.md)', '(output-workflows.md)')
+        + '\n`[Inline](prompts.md)`\n\n```plain\n[Example](prompts.md)\n```\n'
+        + '\n<!-- [Hidden](prompts.md) -->\n\nSee (prompts.md).\n');
+    }
+  },
+  (status, output) => status === 1
+    && output.includes('Reference router must register prompts.md')
+    && output.includes('Source manifest must register prompts.md'),
+);
 
 await runCase(
   'rejects missing progressive-disclosure routing',
@@ -333,6 +349,19 @@ await runCase(
     );
   },
   status => status === 0,
+);
+
+await runCase(
+  'ignores nested examples but checks links after a longer closing fence',
+  async fixtureRoot => {
+    await appendFile(
+      path.join(fixtureRoot, 'references/prompts.md'),
+      '\n````plain\nReview this link:\n```md\n[Example](inside.md)\n```\n`````\n\n[Real link](outside.md)\n',
+    );
+  },
+  (status, output) => status === 1
+    && output.includes('links to missing local target: outside.md')
+    && !output.includes('inside.md'),
 );
 
 await runCase(

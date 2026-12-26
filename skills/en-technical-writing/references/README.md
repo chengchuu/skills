@@ -17,6 +17,10 @@ Read [rule-precedence.md](rule-precedence.md) for every task. Match every applic
 | API reference                       | [document-types.md](document-types.md), [terminology.md](terminology.md)                                                                                                                                                                                                                                                                     | [profiles/react-docs.md](profiles/react-docs.md) for React                      |
 | Source maintenance                  | [source-manifest.md](source-manifest.md)                                                                                                                                                                                                                                                                                                     | The affected foundation or profile                                              |
 
+## Prompt routing
+
+For technical prompts, reusable instructions, or chat-to-agent handoffs, load [prompts.md](prompts.md) and the general references for the requested writing mode. Route by the requested output: a prompt for drafting an issue is not an issue draft. Use the issue or PR guidance only if the prompt needs those conventions.
+
 ## Issue routing
 
 For bug-reproduction instructions, including reproduction READMEs, load [the reproduction guidance](issues.md#reproduction-instructions-and-readmes), [output-workflows.md](output-workflows.md), and the general layers for the requested mode. A standalone reproduction README does not by itself select an issue-form profile.

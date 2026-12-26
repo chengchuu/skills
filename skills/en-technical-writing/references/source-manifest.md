@@ -120,12 +120,17 @@ Conflicts: React tutorial patterns are not universal English rules and do not ap
 
 - Source organization: User-maintained project guidance
 - Source type: Personal override
-- Scope: Concision, structure, vocabulary, and future learned preferences
+- Scope: Concision, structure, vocabulary, and reusable technical prompts
 - Rules derived: Explicit preferences in [personal-style.md](personal-style.md), with task-specific applications in [pull-requests.md](pull-requests.md), [issues.md](issues.md), and [output-workflows.md](output-workflows.md)
 - Interpretation notes: Apply only below user and project rules and above ecosystem and foundation layers
 - Conflicts: Never overrides technical accuracy or protected literals
 - Confidence: High for explicitly recorded preferences; not applicable to future inferred patterns until curated
-- Last validation date: 2026-11-15
+- Last validation date: 2026-12-26
+
+User-supplied prompt guidance reviewed on 2026-12-26:
+
+- Server documentation repository, `docs/LLM/AGENTS.md`: Markdown fences, placeholder notation, input placement, and preservation of approval gates and action limits.
+- Server documentation repository, `docs/LLM/LLM.prompt.md`: The Code, Codex, and Common sections inform [technical prompt writing](prompts.md), including concise requests, read-only reviews, phased changes, and self-contained handoffs. The examples illustrate writing patterns, not permissions, current environment facts, or mandatory task templates.
 
 User-supplied guidance reviewed on 2026-11-15:
 

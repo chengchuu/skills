@@ -21,6 +21,7 @@ const requiredFiles = [
   'references/profiles/react-docs.md',
   'references/pull-requests.md',
   'references/issues.md',
+  'references/prompts.md',
   'references/profiles/react-issues.md',
   'references/profiles/react-prs.md',
   'scripts/validate-references.mjs',
@@ -36,13 +37,25 @@ function isInside(parent, candidate) {
 }
 
 function stripFencedCode(markdown) {
-  return markdown
-    .replace(/```[\s\S]*?```/g, '')
-    .replace(/~~~[\s\S]*?~~~/g, '');
+  const prose = [];
+  let fence = '';
+  for (const line of markdown.split(/\r?\n/)) {
+    const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
+    if (fence) {
+      if (marker && marker[1].startsWith(fence) && !marker[2].trim()) {
+        fence = '';
+      }
+    } else if (marker && !(marker[1][0] === '`' && marker[2].includes('`'))) {
+      fence = marker[1];
+    } else {
+      prose.push(line);
+    }
+  }
+  return prose.join('\n');
 }
 
 function stripMarkdownCode(markdown) {
-  return stripFencedCode(markdown).replace(/`[^`\n]*`/g, '');
+  return stripFencedCode(markdown).replace(/`[^`\n]*`/g, '').replace(/<!--[\s\S]*?-->/g, '');
 }
 
 function markdownTableRows(markdown) {
@@ -144,7 +157,7 @@ try {
   // The missing references directory is already reported through required files.
 }
 
-const layerReferencePaths = ['pull-requests.md', 'issues.md'];
+const layerReferencePaths = ['pull-requests.md', 'issues.md', 'prompts.md'];
 for (const [directory, requiredEntries] of [
   ['references/foundations', ['google-style.md', 'microsoft-voice.md']],
   ['references/profiles', ['react-docs.md', 'react-prs.md', 'react-issues.md']],
@@ -340,14 +353,6 @@ for (const marker of [
     errors.push(`Source manifest must include ${marker}`);
   }
 }
-for (const referencePath of layerReferencePaths) {
-  if (!router.includes(`(${referencePath})`)) {
-    errors.push(`Reference router must register ${referencePath}.`);
-  }
-  if (!manifest.includes(`(${referencePath})`)) {
-    errors.push(`Source manifest must register ${referencePath}.`);
-  }
-}
 
 const markdownFiles = [...contents.entries()].filter(([relativePath]) => relativePath.endsWith('.md'));
 const markdownLinkPattern = /!?\[[^\]]*]\(\s*(<[^>\n]+>|[^\s)\n]+)(?:\s+(?:"[^"\n]*"|'[^'\n]*'|\([^)\n]*\)))?\s*\)/g;
@@ -405,6 +410,18 @@ async function validateLocalDestination(relativePath, rawDestination) {
   }
 }
 
+for (const [source, label] of [[router, 'Reference router'], [manifest, 'Source manifest']]) {
+  const missing = new Set(layerReferencePaths);
+  for (const match of stripMarkdownCode(source).matchAll(markdownLinkPattern)) {
+    if (!match[0].startsWith('!')) {
+      missing.delete(match[1]);
+    }
+  }
+  for (const referencePath of missing) {
+    errors.push(`${label} must register ${referencePath}.`);
+  }
+}
+
 for (const [relativePath, content] of markdownFiles) {
   const prose = stripMarkdownCode(content);
   for (const match of prose.matchAll(markdownLinkPattern)) {
@@ -448,10 +465,8 @@ for (const [relativePath, content] of markdownFiles) {
 
 const prose = markdownFiles
   .filter(([relativePath]) => relativePath !== 'references/terminology.md')
-  .map(([, content]) => content)
+  .map(([, content]) => stripMarkdownCode(content))
   .join('\n')
-  .replace(/```[\s\S]*?```/g, '')
-  .replace(/`[^`]+`/g, '')
   .replace(/https?:\/\/\S+/g, '');
 for (const [american, alternative] of [
   ['behavior', 'behaviour'],

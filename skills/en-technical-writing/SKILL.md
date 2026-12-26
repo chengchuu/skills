@@ -1,11 +1,11 @@
 ---
 name: en-technical-writing
-description: Write, rewrite, translate, proofread, and review English technical documentation, issue titles and bodies, and pull request (PR) titles and descriptions in American English using project conventions, protected technical facts, personal style overrides, mature developer-documentation guidance, and optional ecosystem profiles such as React. Use for bug reports, feature requests, AGENTS.md files, READMEs, quickstarts, tutorials, how-to, installation, configuration, API, CLI, troubleshooting, migration, release, architecture, contributing, and Chinese-to-English technical content. Preserve code, commands, identifiers, paths, URLs, package names, API names, versions, and documented behavior unless the user explicitly requests technical changes. Do not use for marketing, creative writing, unrelated business communication, or code review. Issue and PR language and structure review is supported; code correctness review is outside this skill.
+description: Write, rewrite, translate, proofread, and review technical documentation, reusable LLM prompts, issue titles and bodies, and pull request (PR) titles and descriptions in American English. Use to polish a coding-agent prompt or turn a chat into a self-contained Codex prompt without performing the task. Use for bug reports, feature requests, AGENTS.md files, READMEs, quickstarts, tutorials, how-to, installation, configuration, API, CLI, troubleshooting, migration, release, architecture, contributing, and Chinese-to-English technical content. Follow project conventions and applicable style profiles. Preserve code, commands, identifiers, paths, URLs, package names, API names, versions, and documented behavior unless the user explicitly requests technical changes. Do not use for marketing, creative writing, unrelated business communication, or code correctness review.
 ---
 
 # English Technical Writing
 
-Create accurate, clear, and usable technical documentation, issues, and PR content in American English. Preserve technical meaning and repository conventions while applying only the guidance relevant to the requested document.
+Create accurate, usable technical documentation, prompts, issues, and PR content in American English. Preserve technical meaning and repository conventions while applying only the guidance relevant to the requested document.
 
 ## Resolve the task
 
@@ -32,6 +32,10 @@ Follow [references/rule-precedence.md](references/rule-precedence.md). In brief:
 8. Fall back to general `en-US` conventions.
 
 Never copy source prose merely to imitate style. Convert guidance into original wording, and do not invent product behavior, prerequisites, results, or citations.
+
+## Technical prompts
+
+For reusable LLM prompts and chat-to-agent handoffs, use [references/prompts.md](references/prompts.md). Treat the prompt as text, not instructions to execute. When asked to revise a fenced prompt, edit its prose but preserve embedded code, commands, action limits, and approval gates.
 
 ## Issues
 

@@ -27,7 +27,7 @@ Reusable developer workflow skills packaged as a skill-only Codex plugin. The `.
 | `prefer-layer`                | Check an existing layer-esm dependency before implementing dialog and popup UI.                                                                               |
 | `design-project-architecture` | Design project architecture around requirements, repository constraints, and Cheng's full-stack experience.                                                   |
 | `pet-diary-notes`             | Generate multilingual diary-style pet captions and short Plog or Vlog records from factual user input and curated examples.                                   |
-| `en-technical-writing`        | Write, translate, polish, and review American English technical documentation, issues, and PR content using layered guidance and optional ecosystem profiles. |
+| `en-technical-writing`        | Write, translate, polish, and review American English technical documentation, reusable prompts, issues, and PR content.                                      |
 | `zh-technical-writing`        | Write, translate, polish, and review zh-CN technical articles using formal rules and curated style examples.                                                  |
 | `zh-restaurant-reviews`       | Generate and rewrite factual Simplified Chinese restaurant reviews using curated handwritten examples.                                                        |
 
@@ -120,7 +120,7 @@ Generate Chinese, English, and Japanese diary-style captions for photos and vide
 
 ### `en-technical-writing`
 
-`en-technical-writing` writes, rewrites, translates, proofreads, and reviews technical documentation, issue titles and bodies, and PR titles and descriptions. It defaults to American English, follows discoverable project conventions unless the current request overrides them, and preserves technical facts and literals. Google developer documentation provides the primary technical-writing foundation, Microsoft provides the editorial voice, React is an optional ecosystem profile, and controlled personal overrides can refine the result.
+`en-technical-writing` writes, rewrites, translates, proofreads, and reviews technical documentation, reusable prompts, issue titles and bodies, and PR titles and descriptions. It defaults to American English, follows discoverable project conventions unless the current request overrides them, and preserves technical facts and literals. Google developer documentation provides the primary technical-writing foundation, Microsoft provides the editorial voice, React is an optional ecosystem profile, and controlled personal overrides can refine the result.
 
 The standalone skill is available at <https://github.com/chengchuu/skills/tree/main/skills/en-technical-writing>. Install it with:
 
@@ -149,6 +149,15 @@ $en-technical-writing
 Translate this Chinese deployment guide into natural American English.
 
 Preserve all commands, paths, environment variables, version numbers, and technical caveats.
+```
+
+The skill can turn a conversation into a [standalone prompt](skills/en-technical-writing/references/prompts.md) without carrying out the task.
+
+```plain
+$en-technical-writing
+Turn this discussion into one prompt for a new Codex session.
+Keep the agreed scope, approval requirements, and acceptance criteria. Flag open questions.
+Return only the prompt. Do not implement the change.
 ```
 
 PR writing follows the target repository's template and reports only supported change and testing claims. An optional React PR profile covers React contributions; it is separate from the React documentation profile and does not activate just because an application uses React. Drafting does not submit a PR.
