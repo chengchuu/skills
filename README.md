@@ -93,7 +93,7 @@ Requirements:
 - Include delivery stages, validation, risks, and rollback considerations.
 ```
 
-Codex may select `design-project-architecture` when a request asks to choose a project stack, map components and data flow, define repository structure, compare architecture options, or plan the evolution of an existing system.
+Codex may select `design-project-architecture` when a request asks to choose a project stack, map components and data flow, define repository structure, structure Go modules or a workspace of independent repositories, compare architecture options, or plan the evolution of an existing system.
 
 ### `pet-diary-notes`
 

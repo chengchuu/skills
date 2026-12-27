@@ -10,6 +10,7 @@
 - [25-0603-Kitty-Little-Disco](#25-0603-kitty-little-disco)
 - [25-0603-Paw-Up-Playtime](#25-0603-paw-up-playtime)
 - [25-0610-Little-Paws-Lazy-Lounging](#25-0610-little-paws-lazy-lounging)
+- [25-0610-Little-Paws-Lots-of-Love](#25-0610-little-paws-lots-of-love)
 - [25-0703-A-Quiet-Grooming-Break](#25-0703-a-quiet-grooming-break)
 - [25-0714-Couch-Time-Playtime](#25-0714-couch-time-playtime)
 - [25-0718-Mamamoomama](#25-0718-mamamoomama)
@@ -219,6 +220,20 @@ jp:
 ソファに寝そべって前足をゆったり伸ばす姿は。
 BGM: Blue
 #子猫 #猫のいる暮らし #のんびり #ペット日記
+
+## 25-0610-Little-Paws-Lots-of-Love
+
+zh:
+怀里的小小猫
+小猫安静地窝在我怀里，两只小爪子一下一下地轻轻踩。
+BGM: Ocean Eyes
+#小猫 #猫咪日常 #猫咪踩奶 #宠物日记
+
+en:
+Little Paws, Lots of Love
+Snuggled peacefully in my arms, she gently kneads with her tiny paws.
+BGM: Ocean Eyes
+#Kitten #CatLife #PetDiary
 
 ## 25-0703-A-Quiet-Grooming-Break
 

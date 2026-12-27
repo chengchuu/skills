@@ -217,6 +217,15 @@ The following maintained PWA icon guide was reviewed on 2026-08-10:
 
 It supports the greenfield contract and validation workflow in [frontend-project-icons.md](frontend-project-icons.md). Treat the three asset sizes and purposes, separate normal and maskable artwork, optical sizing, crop safety, and installed visual QA as reusable guidance. Adapt filenames, URLs, source ownership, and delivery paths to the target project.
 
+The following maintained Go workspace and repository guides were reviewed on 2026-12-26:
+
+- `pkg/AGENTS.md`
+- `pkg/GO_PACKAGE_MAINTENANCE.prompt.md`
+- `go-package-template/AGENTS.md`
+- `go-run-wechat-demo/AGENTS.md`
+
+They support the patterns in [go-project-patterns.md](go-project-patterns.md). Treat independent repository boundaries, module-path authority, the separation of the minimum Go version from the build toolchain, the library runtime boundary, desktop binding and embedded-asset contracts, release-line branches, and artifact-level validation as reusable architecture. Keep exact versions, paths, commands, repository names, and framework choices local to the projects where they were verified.
+
 ## Official Product Sources
 
 The following official Bootstrap Icons pages were reviewed on 2026-08-16:

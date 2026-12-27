@@ -76,6 +76,62 @@ Somewhere Only We Know
 
 #子猫 #猫のいる暮らし #まんまるおめめ #ペット日記
 
+## Example: 25-0610-Little-Paws-Lots-of-Love
+
+- Source heading: `25-0610-Little-Paws-Lots-of-Love`
+- Source date: 2025-06-10
+- Version: none
+- Category: Companionship and affection
+- Secondary category: Kneading and cuddling
+- Languages: zh-CN, en
+- Pet identity: 嘟嘟
+- Format: Vlog
+- BGM: Ocean Eyes
+- Mood: Cute
+- Tone: Warm
+- Pet behavior: Gently kneading while held
+- Pet activity: Gently kneading while held
+- Health-related status: Not stated
+- Content type: Real-life
+- Platform: 多平台
+- Source path: `sources/pet-diary-notes/pet.md` (historical path: `temp/pet-examples/pet.md`)
+
+### Chinese
+
+#### Title
+
+怀里的小小猫
+
+#### Description
+
+小猫安静地窝在我怀里，两只小爪子一下一下地轻轻踩。
+
+#### BGM
+
+Ocean Eyes
+
+#### Hashtags
+
+#小猫 #猫咪日常 #猫咪踩奶 #宠物日记
+
+### English
+
+#### Title
+
+Little Paws, Lots of Love
+
+#### Description
+
+Snuggled peacefully in my arms, she gently kneads with her tiny paws.
+
+#### BGM
+
+Ocean Eyes
+
+#### Hashtags
+
+#Kitten #CatLife #PetDiary
+
 ## Example: 26-0808-A-Curious-Look
 
 - Source heading: `26-0808-A-Curious-Look`

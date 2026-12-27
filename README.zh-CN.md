@@ -93,7 +93,7 @@ Requirements:
 - Include delivery stages, validation, risks, and rollback considerations.
 ```
 
-当请求需要选择项目技术栈、梳理组件和数据流、定义仓库结构、比较架构方案，或规划现有系统的演进路径时，Codex 可以选择 `design-project-architecture`。
+当请求需要选择项目技术栈、梳理组件和数据流、定义仓库结构、组织 Go 模块或由独立仓库组成的工作区、比较架构方案，或规划现有系统的演进路径时，Codex 可以选择 `design-project-architecture`。
 
 ### `pet-diary-notes`
 

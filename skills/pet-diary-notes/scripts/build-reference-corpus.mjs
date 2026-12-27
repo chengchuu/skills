@@ -56,6 +56,12 @@ const personalExampleMetadata = new Map([
     format: "Vlog",
     note: "User-provided sofa lounging case; pet identity 嘟嘟, date, Vlog format, real-life status, and platform supplied in request context; Japanese sentence fragment preserved as supplied",
   }],
+  ["25-0610-Little-Paws-Lots-of-Love", {
+    mood: "Cute",
+    tone: "Warm",
+    format: "Vlog",
+    note: "User-provided Chinese and English Vlog captions for the kitten kneading in the owner's arms with Ocean Eyes as BGM",
+  }],
   ["25-0714-Couch-Time-Playtime", {
     mood: "Lively",
     tone: "Playful",
@@ -133,6 +139,7 @@ const groups = {
     ["25-0602 Tired All the Time", "Sofa nap", "Unknown", "Sleeping on a sofa"],
   ],
   "companionship-and-affection.md": [
+    ["25-0610-Little-Paws-Lots-of-Love", "Kneading and cuddling", "Unknown", "Gently kneading while held"],
     ["25-0602-Those-Round-Little-Eyes", "Round-eyed gaze", "Unknown", "Sitting on the floor and looking at the owner"],
     ["25-0601-A-Quiet-Curious-Gaze", "Curious gaze", "Unknown", "Showing a curious, round-eyed expression"],
     ["26-0808-A-Curious-Look", "Curious gaze", "Unknown", "Looking curiously at the owner"],

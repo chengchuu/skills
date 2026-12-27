@@ -16,6 +16,7 @@ When polishing a draft, remove repeated instructions and unnecessary role descri
 
 - In Markdown, put each reusable prompt in its own `plain` fence. If the prompt contains fenced examples, use a longer outer fence so the examples stay inside the prompt. Omit blank lines between instructions, but preserve meaningful whitespace in embedded code. Keep inputs, instructions, list items, and commands on separate lines.
 - When values change between uses, put them first, one labeled input per line. Use lowercase kebab case in angle brackets, such as `Target file: <file-path>`. Keep fixed values and derived paths out of the input list.
+- Mark an input `(optional)` only when the prompt defines its fallback, such as `Review date (optional): today`. Show the default or an example value, and state what happens when the line is omitted. Keep inputs without a fallback required. In a prompt collection, explain the convention once in the usage notes.
 - Tell readers to replace each whole placeholder, including the brackets, and keep surrounding shell quotes. Follow the [command placeholder rules](writing-guidelines.md#command-placeholders). Preserve existing commands, variables, paths, and quotes.
 - For a prompt collection, check for an existing equivalent before adding a variant. Keep alternatives separate, label reusable suffixes, and update affected headings, navigation, and links.
 
