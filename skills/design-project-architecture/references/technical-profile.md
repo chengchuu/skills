@@ -20,6 +20,7 @@ Cheng is an experienced full-stack developer with the following background:
 - Theme color preference: when a greenfield frontend needs ready-made colors and has no established brand palette, use the bundled light and dark blue theme preset.
 - Browser theme-color preference: with the blue preset, use primary blue before initialization or on failure, then switch to the resolved light or dark surface.
 - Website icon preference: for a greenfield website without an established icon system, use locally bundled Bootstrap Icons; show `sun-fill` for the resolved light theme and `moon-stars-fill` for the resolved dark theme.
+- Page interaction preference: apply the [interaction defaults](frontend-interaction-design.md) in both new and existing projects. Make controls recognizable, group related actions, disable unavailable actions, and give immediate feedback.
 - Web fundamentals: HTML and CSS.
 
 Do not infer an ordering or preferred framework or build-tool default within these lists. React 19, Bootstrap 5, and webpack 5 are version preferences, not requirements to choose their respective technologies. Determine the best fit from the project and ask when another preference would materially change the design.

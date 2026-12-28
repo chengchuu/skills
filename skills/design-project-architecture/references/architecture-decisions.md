@@ -96,6 +96,7 @@ Reject a boundary that only renames files or forwards calls without adding owner
 ## Frontend and Delivery
 
 - Define routing, entry points, state ownership, data fetching, error states, accessibility, browser baseline, and rendering strategy.
+- Apply the [page interaction defaults](frontend-interaction-design.md) to the pages in scope, including existing ones. For each action, identify what enables it, whether it needs confirmation, and how the UI reflects progress, success, and failure.
 - Preserve an existing design-token and theme-selection contract. For a greenfield theme, define semantic roles and coordinated light and dark values before styling components.
 - When a greenfield frontend needs ready-made colors and has no established brand palette, prefer the bundled blue theme preset; adapt or reject it when product identity or verified accessibility requirements conflict.
 - When a framework exposes theme variables, map them to the semantic contract instead of maintaining unrelated framework and custom palettes. Synchronize alternate color representations required by consumers.
